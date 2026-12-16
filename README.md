@@ -3,7 +3,7 @@
 ## Sophie Bluel - Architecte d'intérieur
 
 ## Information pour le lancer le code
-
+ -⚠️ Projet non maintenu. Ce dépôt est un projet d'étude réalisé durant ma formation. Il n'est plus mis à jour et contient des vulnérabilités de sécurité connues (dépendances obsolètes). Il est conservé uniquement à des fins d'archive et de démonstration. Ne pas utiliser en production.
  - Lancer le backend depuis votre terminal en suivant les instruction du fichier ReadMe qui se trouve dans le répertoire backend.
  - Si vous désirez afficher le code du backend et du frontend, faites le dans 2 instances de VSCode différentes pour éviter tout problème.  
  
